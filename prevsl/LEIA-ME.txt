@@ -1,0 +1,17 @@
+PRESSEL CZ V2 — COMO PUBLICAR
+
+1. Extraia o ZIP. A URL da VSL está no href dos 7 links de index.html.
+2. Preencha os dados reais e revise os modelos de contato, privacidade e termos.
+3. Envie index.html, contato/privacidade/termos em HTML e a pasta assets
+   para o diretório escolhido da hospedagem.
+4. Abra a URL de publicação e teste todos os botões e imagens clicáveis.
+5. Confirme que a VSL e a oferta correspondem ao assunto apresentado na página e
+   que alegações, evidências e informações do anunciante são corretas.
+
+A página é estática, sem bibliotecas ou PHP. Usa o t.js do tracker fonts (antes de </body>),
+que preenche as macros {rt_...}/{sub..} do link e acrescenta sub1 e tk.
+Todos os 7 acessos ao vídeo usam a mesma URL (para trocar, substitua nos 7 href).
+As fotos são ilustrativas, geradas por IA e salvas em WebP.
+A copy está em tcheco e identifica que se trata de comunicação comercial.
+Não promete eficácia terapêutica de mel e sal nem garante aprovação de anúncios.
+As páginas legais são modelos pendentes de adaptação aos dados e operações reais.
