@@ -1,0 +1,124 @@
+/* Tema escuro HoneyBoost: carregado depois de style.css e main.css */
+:root {
+  --honey-bg: #0b0a08;
+  --honey-surface: #16130e;
+  --honey-line: #3a2f16;
+  --honey-gold: #ffc61a;
+  --honey-amber: #f08c00;
+  --honey-text: #f5efe0;
+  --honey-muted: #bdb39b;
+}
+
+html,
+body { background-color: var(--honey-bg); color: var(--honey-text); }
+
+/* Topo e vídeo */
+.topo-0 { background-color: #000; border-bottom: 3px solid var(--honey-gold); }
+.titulo-topo-0,
+.topo-0 i { color: var(--honey-gold); }
+.topo-marquee { background-color: var(--honey-surface); }
+.topo-1,
+.topo-00 { background-color: var(--honey-bg); }
+
+/* Faixa de frascos restantes */
+.topo-000 { background: linear-gradient(90deg, var(--honey-amber), var(--honey-gold), var(--honey-amber)) !important; }
+.topo-000 .texto-topo-00 { color: #120d00 !important; font-weight: 700 !important; }
+.topo-000 .counter_left {
+  display: inline-block;
+  min-width: 2.2em;
+  padding: 0 0.4em;
+  border-radius: 0.3em;
+  background: #000;
+  color: var(--honey-gold) !important;
+}
+
+/* Título e cronômetro */
+.topo-01 { background: radial-gradient(ellipse at 50% 0%, #3a2800 0%, #120e06 55%, var(--honey-bg) 100%); }
+.titulo-topo-01 { color: #fff; }
+.titulo-topo-01 span { color: var(--honey-gold); text-shadow: 0 0 24px rgba(255, 198, 26, 0.55); }
+.timer { color: var(--honey-gold); }
+.vmask { display: none !important; }
+
+/* Cards */
+.products .item,
+.products .item:hover {
+  color: var(--honey-text);
+  background-color: var(--honey-surface);
+  border: 1px solid var(--honey-line);
+}
+.products a { color: var(--honey-text); }
+.products .item .item-header { background-color: #241d0d; color: var(--honey-gold); }
+.products .item .item-img img {
+  background: radial-gradient(ellipse at center, rgba(255, 170, 0, 0.28) 0%, rgba(255, 170, 0, 0) 68%);
+}
+.products .item .item-info .price b { color: #fff; }
+.products .item .item-info .savings > div { border-color: var(--honey-line) !important; }
+.products .item .item-info .savings > div:first-child { color: var(--honey-gold); }
+.products .item .item-buy .button {
+  color: var(--honey-gold) !important;
+  background: transparent;
+  border: 2px solid var(--honey-gold) !important;
+}
+.products .item:hover .item-buy .button { color: #120d00 !important; background: var(--honey-gold); }
+.products .item .item-totals .totals s { color: var(--honey-muted); }
+.products .item .item-totals .shipping,
+.products .item .item-totals .shipping span { color: var(--honey-muted); }
+
+/* Destaque: card de 5 frascos */
+.products .item.promo,
+.products .item.promo:hover {
+  color: #fff;
+  background: var(--honey-gold);
+  border: 3px solid var(--honey-gold);
+  text-shadow: none;
+  animation: honey-glow 2s ease-in-out infinite;
+}
+.products .item.promo .wrapper { background-image: radial-gradient(ellipse at 50% 35%, #5a3b00 0%, #221700 55%, #0f0b02 100%); }
+.products .item.promo .item-header {
+  background: var(--honey-gold);
+  color: #120d00;
+  font-size: 1.05em;
+  padding: 0.6em 0.5em;
+}
+.products .item.promo .item-img .supply b { color: var(--honey-gold); }
+.products .item.promo .item-img img { max-height: 260px; }
+.products .item.promo .item-info .price b { color: var(--honey-gold); }
+.products .item.promo .item-buy .button,
+.products .item.promo:hover .item-buy .button {
+  color: #120d00 !important;
+  background: linear-gradient(180deg, #ffe066, var(--honey-gold) 50%, var(--honey-amber));
+  border: none !important;
+  font-size: 1.4em;
+}
+.products .item.promo .item-totals .shipping,
+.products .item.promo .item-totals .shipping span { color: var(--honey-gold); }
+
+@media (min-width: 768px) {
+  .products .item.promo { position: relative; z-index: 2; transform: scale(1.07); }
+  .products #kit { padding-top: 1.5em; }
+}
+
+@media (max-width: 767px) {
+  .products .item.promo .item-header { margin: -0.55em 0 0.5em; }
+  .products .item.promo .item-buy .button { font-size: 1.25em; }
+}
+
+@keyframes honey-glow {
+  0%, 100% { box-shadow: 0 0 18px rgba(255, 198, 26, 0.35); }
+  50% { box-shadow: 0 0 44px rgba(255, 198, 26, 0.8); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .products .item.promo { animation: none; box-shadow: 0 0 30px rgba(255, 198, 26, 0.6); }
+}
+
+@media (max-width: 575px) {
+  .titulo-topo-0 { font-size: 18px; white-space: nowrap; }
+}
+
+/* Preços em coroas */
+.products .item .item-info .price { justify-content: center; }
+.products .item .item-info .price b { font-size: 2.9em; white-space: nowrap; }
+@media (max-width: 767px) {
+  .products .item .item-info .price b { font-size: 1.9em; letter-spacing: -0.03em; }
+}
